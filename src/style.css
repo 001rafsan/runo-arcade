@@ -1,0 +1,43 @@
+:root { --bg: #0b0a10; --ink: #fff; --mute: #b8b2c6; --yel: #ffd21a; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); font: 500 16px "Anek Bangla Variable", "Anek Bangla", system-ui, sans-serif; -webkit-tap-highlight-color: transparent; }
+button { font: inherit; cursor: pointer; }
+#top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; background: linear-gradient(#0b0a10, #0b0a10e0 70%, transparent); }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font: 400 26px "Lilita One", sans-serif; }
+.brand img { width: 40px; height: 40px; border-radius: 12px; } .brand b { color: var(--yel); font-weight: 400; }
+#vol { width: 44px; height: 44px; border-radius: 50%; border: 1px solid #ffffff2a; background: #1a1822; color: #fff; }
+#home { max-width: 1200px; margin: 0 auto; padding: 0 20px 60px; }
+.hero h1 { font-size: clamp(34px, 6vw, 64px); margin: 18px 0 6px; line-height: 1.05; } .hero em { color: var(--yel); font-style: normal; } .hero p { color: var(--mute); margin: 0 0 18px; max-width: 640px; }
+#cats { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: none; }
+#cats button { flex: none; height: 40px; padding: 0 16px; border-radius: 99px; border: 1px solid #ffffff22; background: #17151e; color: var(--mute); }
+#cats button.on { background: #fff; color: #111; border-color: #fff; font-weight: 700; }
+#grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.tile { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 190px; padding: 16px; border-radius: 22px; border: 0; color: #fff; text-align: left; overflow: hidden;
+  background: radial-gradient(120% 90% at 80% 0%, var(--c1), transparent 60%), linear-gradient(160deg, var(--c2), #121019); box-shadow: inset 0 0 0 1px #ffffff1c; transition: transform .18s, box-shadow .18s; }
+.tile:hover, .tile:focus-visible { transform: translateY(-4px); box-shadow: inset 0 0 0 2px #ffffff55, 0 14px 30px #0008; }
+.tile .em { position: absolute; right: 12px; top: 6px; font-size: 64px; filter: drop-shadow(0 6px 10px #0007); }
+.tile b { font-size: 22px; } .tile small { color: #e8e3f0cc; font-size: 14px; line-height: 1.3; } .tile i { position: absolute; left: 14px; top: 14px; font-style: normal; font-size: 12px; padding: 2px 9px; border-radius: 99px; background: #0007; color: #fff; }
+.more { margin-top: 40px; } .more h2 { font-size: 20px; } .links { display: flex; flex-wrap: wrap; gap: 10px; } .links a { padding: 10px 16px; border-radius: 14px; background: #17151e; color: #fff; text-decoration: none; box-shadow: inset 0 0 0 1px #ffffff1c; }
+#game { position: fixed; inset: 0; z-index: 10; background: #000; display: flex; flex-direction: column; }
+#game .bar { display: flex; align-items: center; gap: 8px; padding: 8px 10px; padding-top: max(8px, env(safe-area-inset-top)); background: #0b0a10; }
+#game .bar h2 { flex: 1; margin: 0; font-size: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#game .bar button { height: 40px; min-width: 40px; padding: 0 14px; border-radius: 12px; border: 1px solid #ffffff22; background: #1a1822; color: #fff; }
+#back { font-size: 28px; line-height: 1; padding: 0 !important; width: 44px; }
+#play { position: relative; flex: 1; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+#play .stage { position: absolute; touch-action: none; }
+#play iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+#play .hud { position: absolute; z-index: 2; pointer-events: none; }
+dialog { border: 0; border-radius: 24px; padding: 22px; max-width: min(560px, 92vw); background: #17151e; color: #fff; box-shadow: 0 30px 80px #000a, inset 0 0 0 1px #ffffff1c; }
+dialog::backdrop { background: #000a; backdrop-filter: blur(4px); }
+dialog h2 { margin: 0 0 10px; } dialog ul { padding-left: 18px; max-height: 60vh; overflow: auto; } dialog li { margin: 0 0 8px; color: #e3deea; line-height: 1.45; } dialog li b { color: #fff; }
+dialog button { height: 46px; padding: 0 20px; border-radius: 14px; border: 1px solid #ffffff22; background: #26232f; color: #fff; }
+dialog button.main { background: var(--yel); color: #111; border: 0; font-weight: 700; }
+.acts { display: flex; gap: 10px; flex-wrap: wrap; } #o-text { color: #e3deea; white-space: pre-line; }
+#toast { position: fixed; left: 50%; bottom: 90px; transform: translateX(-50%); z-index: 30; padding: 10px 20px; border-radius: 99px; background: #000d; color: #fff; opacity: 0; transition: opacity .2s; pointer-events: none; text-align: center; }
+#toast.on { opacity: 1; }
+.panel { position: absolute; inset: 0; overflow: auto; padding: 16px; display: flex; flex-direction: column; align-items: center; gap: 12px; background: radial-gradient(90% 60% at 50% 0%, #2a1f45, #0b0a10); }
+.panel .btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; } .panel .btns button { height: 50px; padding: 0 20px; border-radius: 16px; border: 1px solid #ffffff2a; background: #26232f; color: #fff; font-size: 18px; }
+.panel .btns button.main { background: var(--yel); color: #111; border: 0; font-weight: 700; }
+.panel h3 { margin: 6px 0 0; font-size: 26px; text-align: center; } .panel p { margin: 0; color: #e3deea; text-align: center; max-width: 620px; }
+.rotate { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; background: #0b0a10e6; text-align: center; }
+.rotate b { font-size: 64px; } .rotate p { margin: 0; font-size: 22px; } .rotate small { color: #aaa; }

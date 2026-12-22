@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0a10">
+<title>RUNO Arcade</title>
+<meta name="description" content="RUNO Arcade: ক্রিকেট, পুল, ক্যারম, রেসিং, ব্লক জগৎ, ষোলো গুটি সহ অনেক খেলা এক জায়গায়, ব্রাউজারেই">
+<link rel="icon" href="./icon.png">
+</head>
+<body>
+<header id="top"><a class="brand" href="#/"><img src="./icon.png" alt=""><span>runo<b>arcade</b></span></a><button id="vol" type="button" aria-label="শব্দ">🔊</button></header>
+<main id="home">
+  <section class="hero"><h1>খেলো, <em>যা খুশি</em></h1><p>সব খেলা ব্রাউজারেই চলে, বটের সঙ্গে বা একই ফোনে দুজনে। তাসের খেলা আর লুডো-দাবা আলাদা অ্যাপে।</p></section>
+  <nav id="cats" aria-label="ধরন"></nav>
+  <div id="grid"></div>
+  <section class="more"><h2>RUNO-র অন্য গেম</h2><div class="links">
+    <a href="https://001rafsan.github.io/runo-no-mercy/">RUNO No Mercy</a><a href="https://001rafsan.github.io/runo-cards/">RUNO Cards (১৫টা তাসের খেলা)</a>
+    <a href="https://001rafsan.github.io/runo-ludo/">RUNO Ludo</a><a href="https://001rafsan.github.io/runo-chess/">RUNO Chess</a></div></section>
+</main>
+<section id="game" hidden>
+  <div class="bar"><button id="back" type="button" aria-label="ফিরে যাও">‹</button><h2 id="g-title"></h2><button id="g-rules" type="button">নিয়ম</button><button id="g-again" type="button">আবার</button></div>
+  <div id="play"></div>
+</section>
+<dialog id="d-rules"><h2 id="r-title"></h2><ul id="r-list"></ul><button class="main" id="r-close" type="button">বুঝেছি</button></dialog>
+<dialog id="d-over"><h2 id="o-title"></h2><p id="o-text"></p><div class="acts"><button class="main" id="o-again" type="button">আবার খেলি</button><button id="o-menu" type="button">মেনুতে</button></div></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

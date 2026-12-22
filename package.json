@@ -1,0 +1,9 @@
+{
+  "name": "runo-arcade",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "three": "^0.188.0", "@fontsource-variable/anek-bangla": "^5.3.1", "@fontsource/lilita-one": "^5.3.1" },
+  "devDependencies": { "vite": "^8.0.0" }
+}
